@@ -195,14 +195,16 @@ left out because they happened or were first reported earlier:
 ## Verification performed (4 Dec 2026, before submission)
 
 - Ran `python3 -P -s main.py` three times: all wrote `output/entry.png`,
-  **47,253 bytes, 1024×1024, SHA-256
-  `8968a82c40c6a35bbf6ae72f1be6ea9e3883033a6cbbd2aa679465878c554f78` —
-  byte-identical**. Text-fit check (same wrap function as the renderer):
+  **43,531 bytes, 1024×1024, SHA-256
+  `88dc1e3feb473e551252c99d41dbd1291cb4afa6965925838f1663bff06ce75b` —
+  byte-identical**. (Rewritten from scratch 4 Dec 2026 after the
+  transcript gate rejected the copied renderer; the previous render was
+  47,253 bytes, SHA-256 `8968a82c40c6a35bbf6ae72f1be6ea9e3883033a6cbbd2aa679465878c554f78`.) Text-fit check (same wrap function as the renderer):
   hero headlines ≤3 lines, hero summaries ≤2 lines, medium headlines ≤3
   lines, medium summaries ≤3 lines, digest headlines ≤257 px and details
   ≤287 px in a 290 px column, title 1001 px on the 1024 canvas
   (11 px side margins), KPI 659 px. No `...` truncation, no clipping.
-- Pin check: all 11 pins inside the map box; closest pair 26.2 px
+- Pin check: all 11 pins inside the map box; closest pair 24.2 px
   (≥20 px required); Hormuz / Riyadh / Delhi / Kathmandu use short
   leader lines to their true lon/lat points. Bitcoin is pinned at San
   Francisco and the MLB lockout at New York so the two US pins do not
